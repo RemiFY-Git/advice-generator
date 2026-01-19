@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Manrope", sans-serif;
+  font-weight: 800;
+  font-size: 28px;
+  background-color: hsl(218, 23%, 16%);
+  color: bisque;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 540px;
+    padding: 1rem;
+}
+
+.card{
+    background-color: hsl(217, 19%, 24%);
+    border-radius: 15px;
+    padding: 2.5rem 2rem 4rem;
+    text-align: center;
+}
+
+.header{
+    letter-spacing: 4px;
+    color: hsl(150, 100%, 66%);
+    margin-bottom: 1.5rem;
+}
+
+.text-container {
+    font-size: 28px;
+    line-height: 1.4;
+    margin-bottom: 2rem;
+}
+
+.btn {
+  position: absolute;
+  bottom: -30px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: hsl(150, 100%, 66%);
+  border: none;
+  border-radius: 50%;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.btn:hover{
+    box-shadow: 0 0 30px hsl(150, 100%, 66%);
+}
+
